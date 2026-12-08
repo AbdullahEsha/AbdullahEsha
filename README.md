@@ -1,4 +1,3 @@
-
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.11.0/devicon.min.css">
 
 <p> <img src="https://komarev.com/ghpvc/?username=abdullahesha&show_icons=true&theme=gotham" alt="abdullahesha" /> </p>
@@ -6,25 +5,26 @@
  
  ![waving](https://capsule-render.vercel.app/api?type=waving&height=90&color=gradient)
  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Mouse+Memoirs&size=65&pause=500&color=06CD9C&vCenter=true&width=600&height=90&lines=Hi+there+👋;I+am+Abdullah+Esha;A+Full-Stack+Web-Developer)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.vercel.app?font=Mouse+Memoirs&size=65&pause=500&color=06CD9C&vCenter=true&width=600&height=90&lines=Hi+there+👋;I+am+Abdullah+Esha;A+Full-Stack+Web-Developer)](https://git.io/typing-svg)
 
- 
  </div>
 
 <!-- <h1 align="center">Hi there 👋, I'm Abdullah Esha</h1> -->
 <hr>
 
-- 🔭 I’m currently working on *`A project based on Vite, .NET(MVC) & MSSQL`*
+- 🔭 I’m currently working on _`A project based on Vite, .NET(MVC) & MSSQL`_
 
 - 🤔 I’m looking for help with **`.NET`, `JAVA Spring Boot`**
 
-- 📫 How to reach me: <a href="https://abdullahesha.github.io/"><img src="https://raw.githubusercontent.com/AbdullahEsha/AbdullahEsha/main/1084269.png" alt="website" width="25px" height="22px"></a> <a href="mailto:shahariaresha@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="gmail" width="25px" height="22px"></a> <a href="https://www.facebook.com/shahriar.isha"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384053.png" alt="facebook" width="25px" height="22px"></a> <a href="https://www.linkedin.com/in/AbdullahEsha/"><img src="https://cdn.worldvectorlogo.com/logos/linkedin-icon-2.svg" alt="linkedin" width="25px" height="22px"></a> 
+- 📫 How to reach me: <a href="https://abdullahesha.github.io/"><img src="https://raw.githubusercontent.com/AbdullahEsha/AbdullahEsha/main/1084269.png" alt="website" width="25px" height="22px"></a> <a href="mailto:shahariaresha@gmail.com"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Gmail_icon_%282020%29.svg" alt="gmail" width="25px" height="22px"></a> <a href="https://www.facebook.com/shahriar.isha"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384053.png" alt="facebook" width="25px" height="22px"></a> <a href="https://www.linkedin.com/in/AbdullahEsha/"><img src="https://cdn.worldvectorlogo.com/logos/linkedin-icon-2.svg" alt="linkedin" width="25px" height="22px"></a>
 
 <hr/>
 
 <!-- <details> -->
-  <b>🛠️&nbsp;&nbsp;Languages&nbsp;and&nbsp;Tools</b>
-  <br/>
+
+<b>🛠️&nbsp;&nbsp;Languages&nbsp;and&nbsp;Tools</b>
+<br/>
+
   <p align="left">
    
    <a href="https://getbootstrap.com" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/></a> 
@@ -41,12 +41,12 @@
    <a href="https://laravel.com/" target="_blank"> <img src="https://cdn.worldvectorlogo.com/logos/laravel-2.svg" alt="laravel" width="40" height="40"/></a>
    
    <a href="https://heroku.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/></a>
-   <a href="https://vercel.com/" target="_blank"><img src="https://developer.auth0.com/resources/logos/vercel-logo.svg" alt="vercel" width="40" height="40"/></a>
+   <a href="https://vercel.com/" target="_blank"><img src="https://thesvg.org/icons/vercel/dark.svg" alt="vercel" width="40" height="40"/></a>
    <a href="https://www.netlify.com/" target="_blank"><img src="https://seeklogo.com/images/N/netlify-icon-logo-7CF6AA9DC7-seeklogo.com.png" alt="netlify" width="40" height="40"/></a>
    <a href="https://www.linux.org/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/></a>
    <a href="https://www.docker.com/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/></a>
    <a href="https://aws.amazon.com/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg" alt="aws" width="40" height="40"/></a>
-   <a href="https://www.namecheap.com/" target="_blank"><img src="https://static-00.iconduck.com/assets.00/namecheap-icon-512x512-jcdkwntk.png" alt="namecheap" width="40" height="40"/></a>
+   <a href="https://www.namecheap.com/" target="_blank"><img src="https://thesvg.org/icons/namecheap/default.svg" alt="namecheap" width="40" height="40"/></a>
    <a href="https://cloud.google.com" target="_blank"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/></a>
    
    <a href="https://www.mysql.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a>
@@ -70,13 +70,11 @@
 <hr/>
 
 <div align="center">
-  <a href="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahesha&layout=compact&theme=city_lights">
-    <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=abdullahesha&layout=compact&theme=city_lights" />
-  </a>
-</div>
-<br>
-<div align="center">
-  <a href="https://github-readme-stats.vercel.app/api?username=abdullahesha&layout=compact&show_icons=true&theme=city_lights">
-    <img align="center" src="https://github-readme-stats.vercel.app/api?username=abdullahesha&layout=compact&show_icons=true&theme=city_lights" />
-  </a>
+  <img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
+  <br>
+  <img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" />
+  <img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" />
+  <br>
+  <img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="98%" />
 </div>
